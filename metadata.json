@@ -1,0 +1,5 @@
+{
+  "name": "Détecteur de Vidéo IA",
+  "description": "Une application pour analyser des vidéos et détecter si elles ont été générées par une intelligence artificielle en examinant les images clés.",
+  "requestFramePermissions": []
+}
